@@ -1,0 +1,36 @@
+body {
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    flex-direction: column;
+    align-items: center;
+    background: rgb(228, 120, 120)
+}
+
+img {
+    margin-top: 100px;
+    width: 350px;
+    border-radius: 50%;
+    border: solid black;
+}
+
+h1 {
+    color: rgb(20, 13, 13);
+}
+
+.buttons {
+    margin-top: 18px;
+    padding: 14px 90px 14px 90px;
+    font-size: 27px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 164, 164);
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 1px 5px 3px rgba(0,0,0,0.1);
+}
+
+.buttons:hover {
+    background-color: rgb(209, 50, 50);
+}
